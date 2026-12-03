@@ -1,5 +1,4 @@
-a  = 67
-b = 41
-real = a/b
-floor = a//b
-print(real,floor)
+a = 5
+square = a*a
+cube = a*a*a
+print(square,cube)
